@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BUNDLE_ID</key>
+	<string>ma.nerotech.stylesyc</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Business Card</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.10</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb1098444077857386</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.1081988566366-6ta6cchmtcckb7qrjr1acnbe1mt8e43a</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>CLIENT_ID</key>
+	<string>1081988566366-6ta6cchmtcckb7qrjr1acnbe1mt8e43a.apps.googleusercontent.com</string>
+	<key>FacebookAppID</key>
+	<string>1098444077857386</string>
+	<key>FacebookClientToken</key>
+	<string>1b2312a4988ac0162aa93ab805c3d71f</string>
+	<key>FacebookDisplayName</key>
+	<string>StyleSync</string>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>fbapi</string>
+		<string>fbapi20130214</string>
+		<string>fbapi20130410</string>
+		<string>fbapi20130702</string>
+		<string>fbapi20131010</string>
+		<string>fbapi20131219</string>
+		<string>fbapi20140410</string>
+		<string>fbapi20140116</string>
+		<string>fbapi20150313</string>
+		<string>fbapi20150629</string>
+		<string>fbapi20160328</string>
+		<string>fbauth</string>
+		<string>fb-messenger-share-api</string>
+		<string>fbauth2</string>
+		<string>fbshareextension</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Afin de vous permettre de personnaliser votre expérience, notre application a besoin d'accéder à vos photos. Nous n'utiliserons ces photos qu'à des fins spécifiques telles que la création de profils, le partage d'images ou d'autres fonctionnalités liées à la visualisation de contenu multimédia. Veuillez noter que nous ne partagerons ni ne stockerons vos photos sans votre consentement explicite. Votre vie privée est importante pour nous, et nous nous engageons à protéger vos données personnelles.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Pour vous offrir une expérience personnalisée, notre application a besoin d'accéder à vos contacts. Nous ne collectons ni ne stockons aucune information de contact sans votre consentement. Vos informations resteront privées et ne seront utilisées que dans le but de faciliter des interactions sociales au sein de l'application. Nous respectons votre vie privée et nous nous engageons à protéger vos données personnelles.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>We need access to Face ID to securely authenticate your identity and provide a seamless login experience. Your biometric data is never stored or shared and will only be used for authentication purposes in this app.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Afin de vous fournir une expérience personnalisée basée sur votre emplacement, notre application nécessite l'accès à votre position lorsque vous l'utilisez. Nous utilisons cette information uniquement pour fournir des fonctionnalités telles que la recherche de magasins à proximité, les indications routières, ou d'autres services basés sur la localisation. Votre vie privée est importante pour nous, et nous ne collecterons ni ne partagerons votre position sans votre consentement explicite. Nous nous engageons à protéger vos données personnelles et à garantir votre sécurité lors de l'utilisation de notre application.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Afin de vous offrir une expérience interactive, notre application nécessite l'accès à votre microphone. Nous utilisons le microphone uniquement pour permettre des fonctionnalités telles que l'enregistrement vocal, les appels vocaux ou d'autres interactions audio. Votre vie privée est notre priorité, et nous ne collecterons ni ne stockerons aucune information audio sans votre autorisation explicite. Nous nous engageons à protéger vos données personnelles et à garantir votre sécurité lors de l'utilisation de notre application.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Afin de vous permettre de personnaliser votre expérience, notre application a besoin d'accéder à vos photos. Nous n'utiliserons ces photos qu'à des fins spécifiques telles que la création de profils, le partage d'images ou d'autres fonctionnalités liées à la visualisation de contenu multimédia. Veuillez noter que nous ne partagerons ni ne stockerons vos photos sans votre consentement explicite. Votre vie privée est importante pour nous, et nous nous engageons à protéger vos données personnelles.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Afin de vous permettre de personnaliser votre expérience, notre application a besoin d'accéder à vos photos. Nous n'utiliserons ces photos qu'à des fins spécifiques telles que la création de profils, le partage d'images ou d'autres fonctionnalités liées à la visualisation de contenu multimédia. Veuillez noter que nous ne partagerons ni ne stockerons vos photos sans votre consentement explicite. Votre vie privée est importante pour nous, et nous nous engageons à protéger vos données personnelles.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Afin de fournir une expérience vocale interactive, notre application utilise la reconnaissance vocale. Nous avons besoin d'accéder à votre microphone pour transcrire vos commandes vocales en texte et exécuter les actions correspondantes. Votre vie privée est importante pour nous, et nous ne collecterons ni ne stockerons aucune information audio sans votre autorisation explicite. Nous nous engageons à protéger vos données personnelles et à garantir votre sécurité lors de l'utilisation de notre application.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>Your data will be used to offer you personalized outfit suggestions and fashion ads based on your preferences and activity.</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1081988566366-6ta6cchmtcckb7qrjr1acnbe1mt8e43a</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
+</dict>
+</plist>

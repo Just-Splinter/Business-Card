@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[10],{1693:function(e,i,n){"use strict";n.r(i),n.d(i,"MotionWeb",function(){return o});var t=n(195);class o extends t.d{constructor(){super(),this.registerWindowListener("devicemotion","accel"),this.registerWindowListener("deviceorientation","orientation")}}}}]);

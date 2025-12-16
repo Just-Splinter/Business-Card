@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[177],{1677:function(e,s,r){"use strict";r.r(s),r.d(s,"AppTrackingTransparencyWeb",function(){return n});var t=r(195);class n extends t.d{getStatus(){return Promise.resolve({status:"authorized"})}requestPermission(){return Promise.resolve({status:"authorized"})}}}}]);

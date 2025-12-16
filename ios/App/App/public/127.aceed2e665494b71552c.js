@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[127],{1715:function(e,s,t){"use strict";t.r(s);var n=t(7),o=t.n(n),c=t(184),r=t(32);class a extends c.a{constructor(e){super(e,"spin")}render(){const{config:e,children:s,styles:t}=this.state;return this.canShow()?o.a.createElement(r.hb,{style:this.style(),name:e.type,color:e.color}):null}}s.default=o.a.memo(a)}}]);

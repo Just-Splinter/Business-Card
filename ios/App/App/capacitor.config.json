@@ -1,0 +1,105 @@
+{
+	"appId": "ma.nerotech.business-card",
+	"appName": "Business Card",
+	"bundledWebRuntime": true,
+	"npmClient": "npm",
+	"webDir": "dist",
+	"loggingBehavior": "none",
+	"zoomEnabled": false,
+	"cordova": {},
+	"server": {
+		"iosScheme": "https",
+		"androidScheme": "http"
+	},
+	"plugins": {
+		"CapacitorHttp": {
+			"enabled": true
+		},
+		"ContextMenu": {
+			"forceImport": "./node_modules/capacitor-context-menu"
+		},
+		"PushNotifications": {
+			"presentationOptions": [
+				"badge",
+				"sound",
+				"alert"
+			]
+		},
+		"SplashScreen": {
+			"launchShowDuration": 0,
+			"launchAutoHide": true,
+			"backgroundColor": "#000000",
+			"androidScaleType": "CENTER_CROP",
+			"showSpinner": true,
+			"androidSpinnerStyle": "horizontal",
+			"iosSpinnerStyle": "large",
+			"spinnerColor": "#ffffff",
+			"splashImmersive": false,
+			"splashFullScreen": true,
+			"useDialog": false
+		},
+		"Keyboard": {
+			"resize": "ionic",
+			"resizeOnFullScreen": true
+		},
+		"PhotoViewer": {
+			"iosImageLocation": "Library/Images",
+			"androidImageLocation": "Files/Image"
+		},
+		"GoogleAuth": {
+			"scopes": [
+				"profile",
+				"email"
+			],
+			"serverClientId": "1081988566366-ccnu2foksql14gd44kr29r2hq2ujnmtd.apps.googleusercontent.com",
+			"clientId": "1081988566366-ccnu2foksql14gd44kr29r2hq2ujnmtd.apps.googleusercontent.com",
+			"forceCodeForRefreshToken": true
+		}
+	},
+	"packageClassList": [
+		"BiometricAuth",
+		"FileSharerPlugin",
+		"SmsManagerPlugin",
+		"SignInWithApple",
+		"ContactsPlugin",
+		"FacebookLogin",
+		"FirebaseAnalytics",
+		"HttpPlugin",
+		"KeepAwakePlugin",
+		"NativeAudio",
+		"PhotoViewerPlugin",
+		"FaceDetectionPlugin",
+		"AppPlugin",
+		"CAPBrowserPlugin",
+		"CAPCameraPlugin",
+		"ClipboardPlugin",
+		"DevicePlugin",
+		"DialogPlugin",
+		"FilesystemPlugin",
+		"GeolocationPlugin",
+		"HapticsPlugin",
+		"KeyboardPlugin",
+		"LocalNotificationsPlugin",
+		"CAPNetworkPlugin",
+		"PushNotificationsPlugin",
+		"ScreenReaderPlugin",
+		"SharePlugin",
+		"SplashScreenPlugin",
+		"StatusBarPlugin",
+		"ToastPlugin",
+		"DatetimePickerPlugin",
+		"FileOpenerPlugin",
+		"AppReviewPlugin",
+		"FilePickerPlugin",
+		"TorchPlugin",
+		"InAppBrowserPlugin",
+		"GoogleAuth",
+		"CapacitorDataStorageSqlitePlugin",
+		"NativeBiometric",
+		"NativeSettingsPlugin",
+		"AppTrackingTransparencyPlugin",
+		"SafeAreaPlugin",
+		"ScreenshotPlugin",
+		"VoiceRecorder"
+	]
+}

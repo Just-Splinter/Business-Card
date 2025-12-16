@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <base href="/" />
+  <meta http-equiv="Content-Type" content="text/html;" />
+  <link rel="icon" href="/favicon.ico" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
+  <meta name="title" content="StyleVesti" />
+  <meta name="author" content="NEROTECH" />
+  <meta charset="UTF-8" />
+
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+  <!-- <script>tailwind.config = { corePlugins: { preflight: false } }</script> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@6/swiper-bundle.min.css" crossorigin="anonymous" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;0,800;1,400;1,500&family=Outfit:wght@300;400&display=swap" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link async href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400&display=swap" rel="stylesheet"
+    crossorigin="anonymous" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat&display=swap" rel="stylesheet" crossorigin="anonymous" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700&display=swap"
+    rel="stylesheet" crossorigin="anonymous" />
+  <link href="assets/css/antd.min.css"
+    rel="stylesheet" crossorigin="anonymous" />
+  <style>
+    ::-webkit-scrollbar {
+      display: none;
+    }
+
+    body {
+      margin: 0;
+      background: transparent;
+      font-optical-sizing: auto;
+      font-weight: 400;
+      font-style: normal;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    @keyframes gradient {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    :root {
+      --animate-duration: 1s;
+      --animate-delay: 800s;
+    }
+
+    .splash_body {
+      display: flex;
+      height: 100%;
+      justify-content: center;
+      align-items: center;
+      /*background-image: url(assets/509790c396f8e8b3bd3acd8818d1c438.jpg);*/
+      background-color: transparent;
+      flex-direction: column;
+      background-size: cover;
+      width: 100%;
+      background-position: center;
+    }
+
+    .splash_body_intro {
+      display: flex;
+      height: 100%;
+      justify-content: center;
+      align-items: center;
+      /*background-image: url(assets/509790c396f8e8b3bd3acd8818d1c438.jpg);*/
+      background: linear-gradient(7.8deg, rgb(0 0 0) 15.1%, #43413778 97.5%);
+      background-color: transparent;
+      flex-direction: column;
+      background-size: cover;
+      width: 100%;
+      background-position: center;
+    }
+
+    .default_splash {
+      display: flex;
+      position: relative;
+      align-items: center;
+      height: 100vh;
+      width: 100%;
+      background: transparent;
+      justify-content: center;
+    }
+
+    .default_splash>img {
+      /*animation: animateHeart 1.2s infinite; */
+    }
+
+    .hide_splash {
+      transform: scale(0);
+      opacity: 0;
+      height: 100vh;
+      width: 100%;
+      transition: all 0.7s linear 0s;
+    }
+
+    #layerCmpStyleS {
+      position: absolute;
+      z-index: 1000;
+      background-color: linear-gradient(315deg, rgb(30 31 31) 3%, rgb(73 70 64) 38%, rgb(70 76 76) 68%, rgb(17 17 17) 98%);
+      ;
+    }
+
+    #a {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-transform: uppercase;
+      color: #1670f0;
+      padding: 20px;
+      font-size: 30px;
+
+      letter-spacing: 2px;
+      text-decoration: none;
+      box-shadow: 0 20px 50px rgba(255, 255, 255, 0.15);
+      overflow: hidden;
+      background: #fff;
+    }
+
+    #a:before {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      bottom: 2px;
+      content: "";
+      width: 50%;
+    }
+
+    #a span:nth-child(1) {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(to right, #ffffff, #e2a828);
+      height: 2px;
+      animation: animate1 1s linear infinite;
+    }
+
+    @keyframes animate1 {
+      0% {
+        transform: translateX(-100%);
+      }
+
+      100% {
+        transform: translateX(100%);
+      }
+    }
+
+    #a span:nth-child(2) {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 2px;
+      height: 100%;
+      background: linear-gradient(to bottom, #ffffff, #e2a828);
+      animation: animate2 1s linear infinite;
+      animation-delay: 0.1s;
+    }
+
+    @keyframes animate2 {
+      0% {
+        transform: translateY(-100%);
+      }
+
+      100% {
+        transform: translateY(100%);
+      }
+    }
+
+    #a span:nth-child(3) {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(to left, #ffffff, #e2a828);
+      animation: animate3 1s linear infinite;
+    }
+
+    @keyframes animate3 {
+      0% {
+        transform: translateX(100%);
+      }
+
+      100% {
+        transform: translateX(-100%);
+      }
+    }
+
+    #a span:nth-child(4) {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 2px;
+      height: 100%;
+      background: linear-gradient(to top, #ffffff, #e2a828);
+      animation: animate4 1s linear infinite;
+      animation-delay: 0.1s;
+    }
+
+    @keyframes animate4 {
+      0% {
+        transform: translateY(100%);
+      }
+
+      100% {
+        transform: translateY(-100%);
+      }
+    }
+
+    @keyframes animateHeart {
+      0% {
+        transform: scale(0.8);
+      }
+
+      5% {
+        transform: scale(0.9);
+      }
+
+      10% {
+        transform: scale(0.8);
+      }
+
+      15% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(0.8);
+      }
+
+      100% {
+        transform: scale(0.8);
+      }
+    }
+
+    @keyframes move {
+      0% {
+        background-position: 0 0;
+      }
+
+      50% {
+        background-position: 100% 0;
+      }
+    }
+
+    .bg {
+      background-size: cover;
+      position: fixed;
+      top: -20px;
+      left: -20px;
+      right: -20px;
+      bottom: -20px;
+      filter: blur(0px);
+      background-position: center;
+      z-index: -1;
+    }
+
+    .slogan {
+      color: white;
+      margin-top: 24px;
+      font-size: 36px;
+      font-weight: 400;
+    }
+
+    .mask {
+      width: 210px;
+      height: 130px;
+      animation: move 50s infinite;
+      background-image: url(assets/ab5a250683191e20b64ea59172f68a35.jpg);
+      background-size: cover;
+      mask: url(assets/style-sync-logo.svg);
+      box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+        rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+        rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+      mask-size: contain;
+    }
+
+    .clippy,
+    .clippy-balloon {
+      position: absolute;
+      z-index: 1000;
+      cursor: pointer;
+    }
+
+    .clippy-balloon {
+      background: #1876d2;
+      color: #fff;
+      padding: 8px;
+      font-size: 14px;
+      z-index: 9999999 !important;
+      border: 1px solid black;
+      border-radius: 5px;
+    }
+
+    body {
+      margin: auto;
+      font-family: 'Caveat' !important;;
+      overflow: auto;
+      background-size: 400% 400%;
+      background-attachment: fixed;
+    }
+
+    @keyframes gradient {
+      0% {
+        background-position: 0% 0%;
+      }
+
+      50% {
+        background-position: 100% 100%;
+      }
+
+      100% {
+        background-position: 0% 0%;
+      }
+    }
+
+    .wave {
+      background: rgb(255 255 255 / 25%);
+      border-radius: 1000% 1000% 0 0;
+      position: fixed;
+      width: 200%;
+      height: 12em;
+      animation: wave 10s -3s linear infinite;
+      transform: translate3d(0, 0, 0);
+      opacity: 0.8;
+      bottom: 0;
+      left: 0;
+      z-index: -1;
+    }
+
+    .wave:nth-of-type(2) {
+      bottom: -1.25em;
+      animation: wave 18s linear reverse infinite;
+      opacity: 0.8;
+    }
+
+    .wave:nth-of-type(3) {
+      bottom: -2.5em;
+      animation: wave 20s -1s reverse infinite;
+      opacity: 0.9;
+    }
+
+    @keyframes wave {
+      2% {
+        transform: translateX(1);
+      }
+
+      25% {
+        transform: translateX(-25%);
+      }
+
+      50% {
+        transform: translateX(-50%);
+      }
+
+      75% {
+        transform: translateX(-25%);
+      }
+
+      100% {
+        transform: translateX(1);
+      }
+    }
+
+
+
+    .brand {
+      text-align: justify !important;
+      ;
+
+      width: 200px;
+      height: 200px;
+      position: relative;
+      margin: 0 auto;
+
+    }
+
+    .brand:before {
+      content: "SV";
+      font-size: 35px;
+      /* augmente la taille ici */
+      line-height: 200px;
+      letter-spacing: 0.2rem;
+      color: #ff69b4;
+      font-family: "Playfair Display", serif;
+      font-weight: bold;
+      text-align: center;
+      width: 200px;
+      height: 200px;
+      margin: 0 auto;
+      position: absolute;
+      z-index: 99999 !important;
+    }
+
+    .logo {
+      animation: 5s linear infinite;
+      animation-name: rotate-0;
+      animation-delay: 0s;
+      transform-origin: 50% 50%;
+      transform: rotate(0deg);
+    }
+
+
+    svg path {
+      positon: absolute;
+      fill: none;
+      stroke-width: 2;
+      top: 0;
+      left: 0;
+      /*mix-blend-mode: multiply;*/
+      transform-origin: 50% 50%;
+      transform: rotate(0deg);
+      animation: 4s linear infinite;
+    }
+
+    .logo svg path:nth-child(1) {
+      opacity: 1;
+      animation-name: rotate-1;
+      animation-delay: .5s;
+    }
+
+    .logo svg path:nth-child(2) {
+      opacity: .5;
+      animation-name: rotate-2;
+      animation-delay: .6s;
+    }
+
+    .logo svg path:nth-child(3) {
+      opacity: .8;
+      animation-name: rotate-3;
+      animation-delay: .7s;
+    }
+
+
+    @keyframes scale-1 {
+      0% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(.9);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes rotate-0 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes rotate-1 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes rotate-2 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(-360deg);
+      }
+    }
+
+    @keyframes rotate-3 {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(0deg);
+      }
+    }
+
+    .splash {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #121212, #43413788);
+  text-align: center;
+}
+
+.logo-monogram {
+  font-family: "Bodoni Moda", serif;
+  font-size: 120px;
+  color: #FF69B4;
+  font-weight: 700;
+  animation: scalePulse 2s infinite;
+}
+
+.stylevesti-title {
+  font-family: "Bodoni Moda", serif;
+  font-size: 48px;
+  color: #FF69B4;
+  letter-spacing: 0.15em;
+  margin: 0;
+}
+
+.stylevesti-slogan {
+  font-family: "Caveat", cursive;
+  font-size: 24px;
+  color: #E2A828;
+  margin-top: 12px;
+}
+
+@keyframes scalePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+  </style>
+<link href="/vendor.aceed2e665494b71552c.css" rel="stylesheet"><link href="/app.aceed2e665494b71552c.css" rel="stylesheet"></head>
+
+<body
+  style="height: 100vh; margin: 0px;background-image:url('https://www.yallamorocco.ma/bg-body.png');background-size:contain;background-position:center center">
+  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <div id="root" class="splash_body_intro"></div>
+    <div class="splash">
+  <div class="logo-monogram">SV</div>
+  <h1 class="stylevesti-title">StyleVesti</h1>
+  <p class="stylevesti-slogan">Elegance in every stitch</p>
+</div>
+  <script>
+    window.CLIPPY_CDN = "assets/agents/";
+  </script>
+
+  <!-- <div
+      id="layerCmpStyleS"
+      class="splash_body"
+      style="background-color: #121212d8"
+    >
+      <div class="bg"></div>
+      <div class="mask"></div>
+    </div> -->
+
+  <!-- <div id="layerCmpStyleS" class="strokeWidth">
+      <div class="bg"></div>
+      <div class="mask"></div>
+    </div> -->
+
+
+  <script>
+    var exports = { __esModule: true };
+    
+  </script>
+<script src="/runtime.aceed2e665494b71552c.js"></script><script src="/vendor.aceed2e665494b71552c.js"></script><script src="/vendors~app.aceed2e665494b71552c.js"></script><script src="/app.aceed2e665494b71552c.js"></script></body>
+
+</html>

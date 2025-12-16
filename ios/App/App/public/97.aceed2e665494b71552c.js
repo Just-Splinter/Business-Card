@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[97],{1674:function(n,s,e){"use strict";e.r(s),e.d(s,"SmsManagerPluginWeb",function(){return t});var r=e(195);class t extends r.d{constructor(){super({name:"SmsManager",platforms:["web"]}),this.NOT_SUPPORTED="ERR_PLATFORM_NOT_SUPPORTED"}async send(n){return new Promise((n,s)=>{s(this.NOT_SUPPORTED)})}}}}]);
